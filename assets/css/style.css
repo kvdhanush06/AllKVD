@@ -47,6 +47,15 @@ html[data-theme="dark"] {
 * {
   box-sizing: border-box;
 }
+a {
+  cursor: pointer;
+  text-decoration: none;
+}
+a:hover,
+a:focus-visible,
+a:visited {
+  text-decoration: none;
+}
 html {
   scroll-behavior: smooth;
 }
@@ -220,6 +229,13 @@ html[data-theme="dark"] .btn.primary {
 }
 .site-footer a {
   color: var(--text);
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
 }
 
 html[data-theme="dark"] .card {
