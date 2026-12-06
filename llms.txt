@@ -1,67 +1,57 @@
 # AllKVD — Venkata Dhanush Kakarlamudi
 
-**Venkata Dhanush Kakarlamudi** (also known as **Dhanush K**, **AllKVD**, or **kvdhanush06**) is a software engineer focused on backend systems, distributed architectures, high-throughput APIs, asynchronous worker queues, database performance, and AI-enabled developer products.
+AllKVD is a product hub featuring software products, live sites, demonstrations, and source repositories.
 
-**Primary website:** https://allkvd.dev/
-**GitHub:** https://github.com/kvdhanush06
-**Portfolio:** https://portfolio.allkvd.dev/
-**Resume:** https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view
+Profile: Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
 
-## Professional Profiles
+Primary website: https://allkvd.dev/
+GitHub profile: https://github.com/kvdhanush06
+Portfolio: https://portfolio.allkvd.dev/
 
-- LinkedIn: https://www.linkedin.com/in/venkata-dhanush-k/
-- X: https://x.com/kvdhanush06
-- Medium: https://medium.com/@kvdhanush06
-- Stack Overflow: https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi
-- YouTube: https://www.youtube.com/@kvdhanush0608
-
-## Background & Achievements
-
-- GATE 2026 CS Qualified — Computer Science and Information Technology
-- Software Engineer Intern experience at StudyCubs and AK Capital Advisors
-- Open-source contributor to PrefectHQ FastMCP, with merged pull requests #3736, #3750, and #3768
-- Smart India Hackathon 2025 National Round Qualifier
-- B.Tech Computer Science and Engineering at VIT-AP University
-
-## Core Products & Web Applications
+## Products
 
 ### CogniitSearch
-- **URL:** https://cogniitsearch.allkvd.dev/
-- **GitHub:** https://github.com/kvdhanush06/CogniitSearch
-- **Description:** AI-powered answer and search platform combining web retrieval, source crawling, citation-aware synthesis, queue-backed workers, Redis caching, and streaming responses.
+Research search platform with separate BullMQ queues and workers for search, crawling, and answer generation. Includes retry handling, Redis caching with 1-hour search and 24-hour context TTLs, query rewriting, streamed answers, citation checks, and multi-turn research workflows.
+- Live: https://cogniitsearch.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/CogniitSearch
 
 ### TermsGuard
-- **URL:** https://termsguard.allkvd.dev/
-- **GitHub:** https://github.com/kvdhanush06/TermsGuard
-- **Description:** AI-powered legal document analyzer for Terms of Service and Privacy Policies, producing structured clause analysis and actionable risk insights.
+Consent-driven browser extension and local URL analyzer for Terms of Service and Privacy Policies. Provides plain-language summaries, clause categories, evidence quotes, risk insights, and saved-version comparisons; hosted AI analysis is optional and consent-based.
+- Live: https://termsguard.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/TermsGuard
 
 ### AI Tools Directory
-- **URL:** https://aitoolsdirectory.allkvd.dev/
-- **GitHub:** https://github.com/kvdhanush06/ai-tools-directory
-- **Description:** Searchable directory for discovering AI applications by category, use case, pricing, and practical guides.
+Searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
+- Live: https://aitoolsdirectory.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/ai-tools-directory
 
 ### EduToolsHub
-- **URL:** https://edutoolshub.onrender.com/
-- **GitHub:** https://github.com/kvdhanush06/EduToolsHub
-- **Description:** Education-focused workflow automation application integrating external services with timeout boundaries, validation, and structured fallbacks.
+Django application integrating four external information providers with 5-second request timeouts and fallback results. Includes input validation and configured application logging.
+- Live: https://edutoolshub.onrender.com/
+- Demo: https://youtu.be/Fe0io0Mu53A
+- Repository: https://github.com/kvdhanush06/EduToolsHub
 
 ### SociaSphere
-- **URL:** https://sociasphere.onrender.com/
-- **GitHub:** https://github.com/kvdhanush06/SociaSphere
-- **Description:** Social platform prototype focused on authenticated sessions, relational feed retrieval, and database query optimization.
+Django social platform with authenticated profiles, cursor-paginated feeds, posts, messaging, communities, notifications, and moderation. Real-time messaging and notifications use Django Channels.
+- Live: https://sociasphere.onrender.com/
+- Demo: https://youtu.be/pIHj1mT5XzU
+- Repository: https://github.com/kvdhanush06/SociaSphere
 
-## Repository Hub
+### Droply
+Browser-based transfer tool for files, folders, and text over WebRTC DataChannels. The signaling server coordinates connections without handling file payloads. Includes receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
+- Live: https://droply.allkvd.dev/
+- Repository: https://github.com/kvdhanush06/Droply
 
-- GitHub profile: https://github.com/kvdhanush06
-- AllKVD repository: https://github.com/kvdhanush06/AllKVD
-- Portfolio repository: https://github.com/kvdhanush06/kvdhanush06.github.io
+## Technology
+- Languages: Python, JavaScript, TypeScript, SQL, Java, C/C++
+- Frameworks and libraries: FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- Databases and messaging: PostgreSQL, Redis, BullMQ, Supabase
+- Cloud and infrastructure: Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
+- Tools: Git, GitHub, Postman
 
-## Technology Focus
-
-**Languages:** Python, TypeScript, JavaScript, SQL, Java, C/C++
-**Backend:** FastAPI, Django, Node.js, Express.js, SQLAlchemy, Alembic, Pydantic
-**Data & Messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ, Supabase
-**Infrastructure:** Docker, Nginx, AWS, OCI, GitHub Actions
-**Frontend:** React, HTML, CSS, modern JavaScript
-
-For the canonical personal profile and current project links, use https://allkvd.dev/ and https://portfolio.allkvd.dev/.
+## Official Profiles
+- LinkedIn: https://www.linkedin.com/in/venkata-dhanush-k/
+- X: https://x.com/kvdhanush06
+- YouTube: https://www.youtube.com/@kvdhanush0608/videos
+- Medium: https://medium.com/@kvdhanush06
+- Stack Overflow: https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi

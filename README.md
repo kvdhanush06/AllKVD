@@ -1,75 +1,78 @@
-# AllKVD — Venkata Dhanush Kakarlamudi
+# AllKVD
 
-Source code for **[AllKVD](https://allkvd.dev/)**, the canonical personal landing hub for **Venkata Dhanush Kakarlamudi** (also known as **Dhanush K**, **AllKVD**, and **kvdhanush06**).
+AllKVD is a product hub by Venkata Dhanush Kakarlamudi, featuring software products, live sites, demonstrations, and source repositories.
 
-AllKVD is the central entry point connecting visitors to Dhanush's engineering portfolio, resume, software products, open-source work, and professional profiles.
+**Profile:** Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
+
+**Live site:** https://allkvd.dev/
 
 ## Official Links
 
-- **Website:** https://allkvd.dev/
 - **Portfolio:** https://portfolio.allkvd.dev/
-- **Resume:** https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view
 - **GitHub:** https://github.com/kvdhanush06
 - **LinkedIn:** https://www.linkedin.com/in/venkata-dhanush-k/
 - **X:** https://x.com/kvdhanush06
+- **YouTube:** https://www.youtube.com/@kvdhanush0608/videos
 - **Medium:** https://medium.com/@kvdhanush06
 - **Stack Overflow:** https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi
-- **YouTube:** https://www.youtube.com/@kvdhanush0608/videos
 
-## Highlights
+## Products
 
-- **GATE 2026 CS Qualified** — Computer Science & Information Technology
-- **Software Engineer Intern** experience at StudyCubs and AK Capital Advisors
-- **Open Source Contributor** to [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp), including merged PRs #3736, #3750, and #3768
-- **Smart India Hackathon 2025** — National Round Qualifier
+### CogniitSearch
 
-## Featured Products
+Research search platform with separate BullMQ queues and workers for search, crawling, and answer generation. Includes retry handling, Redis caching with 1-hour search and 24-hour context TTLs, query rewriting, streamed answers, citation checks, and multi-turn research workflows.
 
-- **CogniitSearch** — AI-powered answer and search platform with multi-source retrieval, queue-backed workers, Redis caching, citation-aware synthesis, and streaming responses.
-  - Live: https://cogniitsearch.allkvd.dev/
-  - Repository: https://github.com/kvdhanush06/CogniitSearch
-- **TermsGuard** — AI-powered legal document analyzer for Terms of Service and Privacy Policies.
-  - Live: https://termsguard.allkvd.dev/
-  - Repository: https://github.com/kvdhanush06/TermsGuard
-- **AI Tools Directory** — Searchable directory for discovering AI applications by category, use case, pricing, and practical guides.
-  - Live: https://aitoolsdirectory.allkvd.dev/
-  - Repository: https://github.com/kvdhanush06/ai-tools-directory
-- **EduToolsHub** — Education-focused workflow automation application integrating external services with validation, timeout boundaries, and structured fallbacks.
-  - Live: https://edutoolshub.onrender.com/
-  - Repository: https://github.com/kvdhanush06/EduToolsHub
-- **SociaSphere** — Social platform prototype focused on authenticated sessions, relational feed retrieval, and database query optimization.
-  - Live: https://sociasphere.onrender.com/
-  - Repository: https://github.com/kvdhanush06/SociaSphere
+- **Live:** https://cogniitsearch.allkvd.dev/
+- **Repository:** https://github.com/kvdhanush06/CogniitSearch
 
-## Technology Focus
+### TermsGuard
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C/C++
-- **Backend:** FastAPI, Django, Node.js, Express.js, SQLAlchemy, Alembic, Pydantic
-- **Data & Messaging:** PostgreSQL, Redis, RabbitMQ, BullMQ, Supabase
-- **Infrastructure:** Docker, Nginx, AWS, OCI, GitHub Actions
-- **Frontend:** React, HTML, CSS, modern JavaScript
+Consent-driven browser extension and local URL analyzer for Terms of Service and Privacy Policies. Provides plain-language summaries, clause categories, evidence quotes, risk insights, and saved-version comparisons; hosted AI analysis is optional and consent-based.
 
-## SEO & AI Discoverability
+- **Live:** https://termsguard.allkvd.dev/
+- **Repository:** https://github.com/kvdhanush06/TermsGuard
 
-The site uses canonical URLs, Open Graph metadata, Schema.org JSON-LD, `llms.txt`, `sitemap.xml`, and `robots.txt`. The canonical identity for Dhanush is **Venkata Dhanush Kakarlamudi / AllKVD / kvdhanush06**, with official profiles linked from the website rather than fabricated vanity subdomains.
+### AI Tools Directory
 
-## Repository Structure
+Searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
 
-```text
-.
-├── index.html
-├── 404.html
-├── assets/
-├── site.webmanifest
-├── manifest.json
-├── sitemap.xml
-├── robots.txt
-├── llms.txt
-├── LICENSE
-└── .github/
-    └── workflows/
-        └── deploy.yml
-```
+- **Live:** https://aitoolsdirectory.allkvd.dev/
+- **Repository:** https://github.com/kvdhanush06/ai-tools-directory
+
+### EduToolsHub
+
+Django application integrating four external information providers with 5-second request timeouts and fallback results. Includes input validation and configured application logging.
+
+- **Live:** https://edutoolshub.onrender.com/
+- **Demo:** https://youtu.be/Fe0io0Mu53A
+- **Repository:** https://github.com/kvdhanush06/EduToolsHub
+
+### SociaSphere
+
+Django social platform with authenticated profiles, cursor-paginated feeds, posts, messaging, communities, notifications, and moderation. Real-time messaging and notifications use Django Channels.
+
+- **Live:** https://sociasphere.onrender.com/
+- **Demo:** https://youtu.be/pIHj1mT5XzU
+- **Repository:** https://github.com/kvdhanush06/SociaSphere
+
+### Droply
+
+Browser-based transfer tool for files, folders, and text over WebRTC DataChannels. The signaling server coordinates connections without handling file payloads. Includes receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
+
+- **Live:** https://droply.allkvd.dev/
+- **Repository:** https://github.com/kvdhanush06/Droply
+
+## Technology
+
+- **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
+- **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Databases & Messaging:** PostgreSQL, Redis, BullMQ, Supabase
+- **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
+- **Tools:** Git, GitHub, Postman
+
+## Site Details
+
+This repository contains the static AllKVD product hub, its metadata and crawler files, and its deployment configuration. The site provides canonical URLs, Open Graph metadata, Schema.org structured data, a sitemap, `robots.txt`, and `llms.txt`.
 
 ## License
 
