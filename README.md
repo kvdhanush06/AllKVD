@@ -1,74 +1,73 @@
 # AllKVD — Software Products by Venkata Dhanush Kakarlamudi
 
-AllKVD is a product hub for my software projects, with links to their deployed sites, demos, and source repositories.
+## Short Description
 
-Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications; former Software Engineer Intern at StudyCubs and AK Capital Advisors, and a **Smart India Hackathon 2023 National Round Qualifier**.
+AllKVD is a hub for software products built by Venkata Dhanush Kakarlamudi, bringing product descriptions, live sites, demos, and source repositories together.
 
----
+## About the Creator
+
+Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
 
 ## Official Links
 
-- **Personal Hub:** https://allkvd.dev/
-- **Portfolio:** https://portfolio.allkvd.dev/
-- **Resume:** https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view
-- **LinkedIn:** https://www.linkedin.com/in/venkata-dhanush-k/
-- **X:** https://x.com/kvdhanush06
-- **YouTube:** https://www.youtube.com/@kvdhanush0608
-- **Medium:** https://medium.com/@kvdhanush06
-- **Stack Overflow:** https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi
+- Personal Hub: [allkvd.dev](https://allkvd.dev/)
+- Personal Portfolio: [portfolio.allkvd.dev](https://portfolio.allkvd.dev/)
+- Resume: [View Resume](https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view)
+- LinkedIn: [venkata-dhanush-k](https://www.linkedin.com/in/venkata-dhanush-k/)
+- X: [@kvdhanush06](https://x.com/kvdhanush06)
+- YouTube: [@kvdhanush0608](https://www.youtube.com/@kvdhanush0608)
+- Medium: [@kvdhanush06](https://medium.com/@kvdhanush06)
+- Stack Overflow: [Venkata Dhanush Kakarlamudi](https://stackoverflow.com/users/30895562/venkata-dhanush-kakarlamudi)
+- GitHub: [kvdhanush06](https://github.com/kvdhanush06)
 
-## Highlights
+## Technical Skills
 
-- **GATE 2026 CS Qualified** — Computer Science & Information Technology
-- Former **Software Engineer Intern** at StudyCubs and AK Capital Advisors
-- **Open Source Contributor** to [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
-- **Smart India Hackathon 2025** — National Round Qualifier
-- **Smart India Hackathon 2023** — National Round Qualifier (Team Leader)
+- **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
+- **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Databases & Messaging:** PostgreSQL, Redis, BullMQ, Supabase
+- **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
+- **Tools:** Git, GitHub, Postman
 
----
+## Products
 
-## Tech Stack
+### CogniitSearch — Distributed Retrieval-Augmented Search Platform
 
-- **Languages:** Python • TypeScript • JavaScript • SQL • Java • C/C++
-- **Frameworks & Libraries:** FastAPI • Express.js • Django • React • SQLAlchemy • Alembic • Pydantic
-- **Databases & Messaging:** PostgreSQL • Redis • BullMQ • Supabase
-- **Cloud & Infrastructure:** Amazon Web Services (AWS) • Oracle Cloud Infrastructure (OCI) • Docker • Nginx
-- **Tools:** Git • GitHub • Postman
-
----
-
-## Featured Projects
-
-### **CogniitSearch** — *Distributed Retrieval-Augmented Search Platform*
 - Built a retrieval platform with separate BullMQ queues and workers for search, crawling, and answer generation, with retry handling across the research workflow.
-- Implemented Redis caching with a **1-hour search TTL** and **24-hour context TTL**, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.
+- Implemented Redis caching with a 1-hour search TTL and 24-hour context TTL, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.
 - **Tech Stack:** TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx
-- **[Live Demo](https://cogniitsearch.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/CogniitSearch)**
+- **Live Demo:** [cogniitsearch.allkvd.dev](https://cogniitsearch.allkvd.dev/) · **Repository:** [CogniitSearch](https://github.com/kvdhanush06/CogniitSearch)
 
-### **EduToolsHub** — *Educational Productivity & Workflow Platform*
-- Integrated **4 external service APIs** into the Django application, using **5-second request timeouts** and fallback results when providers fail.
+### EduToolsHub — Fault-Tolerant Workflow Automation Platform
+
+- Integrated 4 external service APIs into the Django application, using 5-second request timeouts and fallback results when providers fail.
 - Built a server-rendered Django application with input validation and configured application logging.
-- **Tech Stack:** Django, Python, SQLite, Requests, Bootstrap
-- **[Live Demo](https://edutoolshub.onrender.com/)** • **[Repository](https://github.com/kvdhanush06/EduToolsHub)**
+- **Tech Stack:** Django, Python, Requests
+- **Live Demo:** [edutoolshub.onrender.com](https://edutoolshub.onrender.com/) · [edutoolshub.allkvd.dev](https://edutoolshub.allkvd.dev/) · **Video Demo:** [YouTube](https://youtu.be/Fe0io0Mu53A) · **Repository:** [EduToolsHub](https://github.com/kvdhanush06/EduToolsHub)
 
-### **SociaSphere** — *Social Networking & Feed Platform*
+### SociaSphere — Social Networking & Feed Platform
+
 - Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.
 - Implemented cursor-paginated feeds and discovery, with real-time messaging and notifications through Django Channels.
 - **Tech Stack:** Django, Python, SQLite, HTML/CSS, Pillow
-- **[Live Site](https://sociasphere.onrender.com/)** • **[Demo](https://youtu.be/pIHj1mT5XzU)** • **[Repository](https://github.com/kvdhanush06/SociaSphere)**
+- **Live Site:** [sociasphere.onrender.com](https://sociasphere.onrender.com/) · **Video Demo:** [YouTube](https://youtu.be/pIHj1mT5XzU) · **Repository:** [SociaSphere](https://github.com/kvdhanush06/SociaSphere)
 
-### **TermsGuard** — *AI-Powered Legal Document Analyzer*
+### TermsGuard — Terms and Privacy Policy Analyzer
+
 - Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and an optional hosted AI provider.
-- Generates plain-language summaries, clause categories, evidence quotes, and comparisons across saved policy versions.
-- **[Live Site](https://termsguard.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/TermsGuard)**
+- Presents plain-language summaries, clause categories, evidence quotes, extraction limits, and comparisons across saved policy versions.
+- **Tech Stack:** JavaScript, HTML, CSS, WebExtensions APIs, Node.js
+- **Live Site:** [termsguard.allkvd.dev](https://termsguard.allkvd.dev/) · **Repository:** [TermsGuard](https://github.com/kvdhanush06/TermsGuard)
 
-### **AI Tools Directory** — *Searchable AI Tools Directory*
+### AI Tools Directory — Searchable AI Tools Directory
+
 - Built a searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
-- Added structured metadata, sitemap, robots.txt, and llms.txt to support search and machine-readable discovery.
-- **[Live Site](https://aitoolsdirectory.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/ai-tools-directory)**
+- Added structured metadata, a sitemap, robots.txt, llms.txt, and claim freshness information for search and machine-readable discovery.
+- **Tech Stack:** Astro, TypeScript, JavaScript, HTML, CSS, Netlify
+- **Live Site:** [aitoolsdirectory.allkvd.dev](https://aitoolsdirectory.allkvd.dev/) · **Repository:** [ai-tools-directory](https://github.com/kvdhanush06/ai-tools-directory)
 
-### **Droply** — *Browser-Based Peer-to-Peer File Transfer*
+### Droply — Peer-to-Peer File Transfer
+
 - Built a browser-based transfer tool for files, folders, and text over WebRTC DataChannels; the signaling server coordinates connections without handling file payloads.
-- Added receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
+- Added receiver consent, optional password-protected transfers, chunked delivery, and transfer resumption after supported connection interruptions.
 - **Tech Stack:** React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker
-- **[Live Site](https://droply.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/Droply)**
+- **Live Site:** [droply.allkvd.dev](https://droply.allkvd.dev/) · **Repository:** [Droply](https://github.com/kvdhanush06/Droply)
