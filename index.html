@@ -307,9 +307,7 @@
 
                 <article class="card product-card reveal center-only">
                   <h3>CogniitSearch</h3>
-                  <p class="project-desc">
-                    Research search platform with separate BullMQ queues and workers for search, crawling, and answer generation. Includes retry handling, Redis caching with 1-hour search and 24-hour context TTLs, query rewriting, streamed answers, citation checks, and multi-turn research workflows.
-                  </p>
+                  <p class="project-desc">Built a retrieval pipeline with 3 BullMQ workflow queues for search, crawling, and answer generation, with retry handling. Implemented Redis caching with a 1-hour search TTL and 24-hour context TTL, alongside query rewriting, streamed answers, citation checks, and multi-turn research workflows.</p>
                   <div class="card-actions">
                     <a
                       class="btn"
@@ -321,52 +319,6 @@
                     <a
                       class="btn"
                       href="https://github.com/kvdhanush06/CogniitSearch"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >GitHub</a
-                    >
-                  </div>
-                </article>
-
-                <article class="card product-card reveal center-only">
-                  <h3>TermsGuard</h3>
-                  <p class="project-desc">
-                    Consent-driven browser extension and local URL analyzer for Terms of Service and Privacy Policies. Provides plain-language summaries, clause categories, evidence quotes, risk insights, and saved-version comparisons; hosted AI analysis is optional and consent-based.
-                  </p>
-                  <div class="card-actions">
-                    <a
-                      class="btn"
-                      href="https://termsguard.allkvd.dev/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Visit</a
-                    >
-                    <a
-                      class="btn"
-                      href="https://github.com/kvdhanush06/TermsGuard"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >GitHub</a
-                    >
-                  </div>
-                </article>
-
-                <article class="card product-card reveal center-only">
-                  <h3>AI Tools Directory</h3>
-                  <p class="project-desc">
-                    Searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
-                  </p>
-                  <div class="card-actions">
-                    <a
-                      class="btn"
-                      href="https://aitoolsdirectory.allkvd.dev/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      >Visit</a
-                    >
-                    <a
-                      class="btn"
-                      href="https://github.com/kvdhanush06/ai-tools-directory"
                       target="_blank"
                       rel="noopener noreferrer"
                       >GitHub</a
@@ -388,13 +340,11 @@
                     </div>
                     <div class="card-content">
                       <h3>EduToolsHub</h3>
-                      <p class="project-desc">
-                        Django application integrating four external information providers with 5-second request timeouts and fallback results. Includes input validation and configured application logging.
-                      </p>
+                      <p class="project-desc">Integrated 4 external learning-resource providers with 5-second request timeouts and provider-isolated failure handling that preserves results from available sources. Built a server-rendered Django application with input validation and configured application logging.</p>
                       <div class="card-actions">
                         <a
                           class="btn"
-                          href="https://edutoolshub.onrender.com/"
+                          href="https://edutoolshub.allkvd.dev/"
                           target="_blank"
                           rel="noopener noreferrer"
                           >Visit</a
@@ -413,6 +363,7 @@
                           rel="noopener noreferrer"
                           >Demo</a
                         >
+                      <a class="btn" href="https://edutoolshub.onrender.com/" target="_blank" rel="noopener noreferrer">Alternate site</a>
                       </div>
                     </div>
                   </div>
@@ -432,13 +383,11 @@
                     </div>
                     <div class="card-content">
                       <h3>SociaSphere</h3>
-                      <p class="project-desc">
-                        Django social platform with authenticated profiles, cursor-paginated feeds, posts, messaging, communities, notifications, and moderation. Real-time messaging and notifications use Django Channels.
-                      </p>
+                      <p class="project-desc">Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation. Implemented cursor-paginated feeds with 15 posts per page and real-time messaging and notifications through Django Channels.</p>
                       <div class="card-actions">
                         <a
                           class="btn"
-                          href="https://sociasphere.onrender.com/"
+                          href="https://sociasphere.allkvd.dev/"
                           target="_blank"
                           rel="noopener noreferrer"
                           >Visit</a
@@ -463,10 +412,50 @@
                 </article>
 
                 <article class="card product-card reveal center-only">
+                  <h3>TermsGuard</h3>
+                  <p class="project-desc">Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and optional hosted AI. Added plain-language summaries, clause categories, evidence quotes, extraction-limit details, and saved-policy comparisons, with browser-local report history capped at 50 entries.</p>
+                  <div class="card-actions">
+                    <a
+                      class="btn"
+                      href="https://termsguard.allkvd.dev/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Visit</a
+                    >
+                    <a
+                      class="btn"
+                      href="https://github.com/kvdhanush06/TermsGuard"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
+                </article>
+
+                <article class="card product-card reveal center-only">
+                  <h3>AI Tools Directory</h3>
+                  <p class="project-desc">Built a searchable static directory for discovering AI tools by category, audience, and use case, with tool details, comparisons, alternatives, and practical guides. Added structured metadata, a sitemap, crawler directives, and claim-freshness information for search and machine-readable discovery.</p>
+                  <div class="card-actions">
+                    <a
+                      class="btn"
+                      href="https://aitoolsdirectory.allkvd.dev/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Visit</a
+                    >
+                    <a
+                      class="btn"
+                      href="https://github.com/kvdhanush06/ai-tools-directory"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >GitHub</a
+                    >
+                  </div>
+                </article>
+
+                <article class="card product-card reveal center-only">
                   <h3>Droply</h3>
-                  <p class="project-desc">
-                    Browser-based transfer tool for files, folders, and text over WebRTC DataChannels. The signaling server coordinates connections without handling file payloads. Includes receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
-                  </p>
+                  <p class="project-desc">Built a browser-based transfer tool for files, folders, and text using WebRTC DataChannels, with WebSocket signaling and configured TURN connectivity for networks that require a relay. Added receiver consent, optional password-protected encryption, 16 KiB chunks, supported reconnection recovery, and SHA-256 file-integrity verification.</p>
                   <div class="card-actions">
                     <a
                       class="btn"
@@ -484,7 +473,6 @@
                     >
                   </div>
                 </article>
-
               </div>
             </div>
           </div>
