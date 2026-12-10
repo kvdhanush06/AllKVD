@@ -6,7 +6,7 @@ AllKVD is a hub for software products built by Venkata Dhanush Kakarlamudi, brin
 
 ## About the Creator
 
-Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
+Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications. Former Software Engineer Intern at StudyCubs and AK Capital Advisors; open-source contributor to Prefect FastMCP.
 
 ## Official Links
 
@@ -24,9 +24,10 @@ Backend & Systems Software Engineer focused on distributed architectures, APIs, 
 
 - **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
 - **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Runtime & Protocols:** Node.js, OAuth2/JWT, WebSocket, WebRTC
 - **Databases & Messaging:** PostgreSQL, Redis, BullMQ, Supabase
 - **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
-- **Tools:** Git, GitHub, Postman
+- **Tools:** Git, GitHub, Postman, Vite
 
 ## Products
 

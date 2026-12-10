@@ -2,7 +2,7 @@
 
 AllKVD is a product hub featuring software products, live sites, demonstrations, and source repositories.
 
-Profile: Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications.
+Profile: Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications. Former Software Engineer Intern at StudyCubs and AK Capital Advisors; open-source contributor to Prefect FastMCP.
 
 Primary website: https://allkvd.dev/
 GitHub profile: https://github.com/kvdhanush06
@@ -55,13 +55,14 @@ Added receiver consent, optional password-protected encryption, **16 KiB chunks*
 - Live: https://droply.allkvd.dev/
 - Repository: https://github.com/kvdhanush06/Droply
 
-## Technology
-- Languages: Python, JavaScript, TypeScript, SQL, Java, C/C++
-- Frameworks and libraries: FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
-- Databases and messaging: PostgreSQL, Redis, BullMQ, Supabase
-- Cloud and infrastructure: Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
-- Tools: Git, GitHub, Postman
+## Technical Skills
 
+- **Languages:** Python, JavaScript, TypeScript, SQL, Java, C/C++
+- **Frameworks & Libraries:** FastAPI, Express.js, Django, React, SQLAlchemy, Alembic, Pydantic
+- **Runtime & Protocols:** Node.js, OAuth2/JWT, WebSocket, WebRTC
+- **Databases & Messaging:** PostgreSQL, Redis, BullMQ, Supabase
+- **Cloud & Infrastructure:** Amazon Web Services (AWS), Oracle Cloud Infrastructure (OCI), Docker, Nginx
+- **Tools:** Git, GitHub, Postman, Vite
 ## Official Profiles
 - LinkedIn: https://www.linkedin.com/in/venkata-dhanush-k/
 - X: https://x.com/kvdhanush06
